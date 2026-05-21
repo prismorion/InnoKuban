@@ -1,0 +1,164 @@
+.footer {
+    margin-top: auto;
+    background: linear-gradient(160deg, #1e1b4b 0%, #312e81 60%, #4338ca 100%);
+    color: #d4d4f4;
+    padding: 64px 0 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 10% 0%, rgba(139, 92, 246, 0.35), transparent 40%),
+        radial-gradient(circle at 90% 100%, rgba(94, 234, 212, 0.18), transparent 40%);
+    pointer-events: none;
+}
+
+.container {
+    position: relative;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand .logoLine {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.logoMark {
+    width: 40px;
+    height: 40px;
+    background: var(--grad-primary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 16px rgba(124, 58, 237, 0.5);
+}
+
+.brandName {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    color: #fff;
+    letter-spacing: -0.02em;
+}
+
+.brandText {
+    font-size: 14px;
+    color: #b4b6e8;
+    line-height: 1.6;
+    max-width: 320px;
+}
+
+.colTitle {
+    color: #fff;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 16px;
+}
+
+.linkList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.linkList li, .linkList a {
+    color: #b4b6e8;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.linkList a:hover {
+    color: #fff;
+}
+
+.bottom {
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 13px;
+    color: #9696c8;
+}
+
+.bottomLinks {
+    display: flex;
+    gap: 24px;
+}
+
+.bottomLinks a:hover {
+    color: #fff;
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+}
+
+@media (max-width: 700px) {
+    .footer {
+        padding: 28px 0 20px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding-bottom: 20px;
+        text-align: center;
+    }
+
+    .brand .logoLine {
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .brandName {
+        font-size: 18px;
+    }
+
+    .brandText {
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    .brandText,
+    .colTitle,
+    .linkList {
+        display: none;
+    }
+
+    .bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+        padding-top: 16px;
+        font-size: 12px;
+    }
+
+    .bottomLinks {
+        gap: 16px;
+    }
+}
