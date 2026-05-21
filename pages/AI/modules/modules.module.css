@@ -4,6 +4,10 @@
     gap: 32px;
 }
 
+.col {
+    min-width: 0;
+}
+
 .col h4 {
     font-size: 15px;
     margin-bottom: 16px;
